@@ -12,7 +12,8 @@
 ### Integrar herramientas interactivas como mapas y calificaciones para mejorar la toma de decisiones de los viajeros.
 
 # Estado del Proyecto
-### Mi proyecto de ecoturismo en Risaralda está en la fase de planificación y estructuración. Ya definí los objetivos, funcionalidades principales y la estructura general de la plataforma. Actualmente, estoy organizando los módulos clave, como el mapa interactivo, el directorio de socios comerciales y las páginas de los municipios. El siguiente paso es definir el stack tecnológico y comenzar con los primeros prototipos de diseño para luego pasar al desarrollo.
+### nuestro proyecto de ecoturismo en Risaralda está en la fase de planificación y estructuración. Ya definimos los objetivos, funcionalidades principales y la estructura general de la plataforma. Actualmente, estamos organizando los módulos clave, como el mapa interactivo, el directorio de socios comerciales y las páginas de los municipios. El siguiente paso es definir el stack tecnológico y comenzar con los primeros prototipos de diseño para luego pasar al desarrollo.
+
 # Stack Tecnológico
 # Participantes (Nombre, Correo, Contacto)
 ### José Ángel Mejía Medina  
