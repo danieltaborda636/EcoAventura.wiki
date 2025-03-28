@@ -20,12 +20,8 @@ nuestro proyecto de ecoturismo en Risaralda está en la fase de planificación y
 |Nombre                              |Correo                                            |Teléfono             |
 |------------------------------------|--------------------------------------------------|---------------------|
 |José Ángel Mejía Medina             |joseangelmejiamedina@gmail.com                    |+57 322 5602635      |
-### Carlos Daniel Taborda Garzon
-### Correo: ctabordagarzon@gmail.com
-### tel: +57 300 7971407
-### Maikel Tamayo García 
-### Correo: maikelfox8400@gmail.com
-### tel: +34 623 46 11 06
-
+|Carlos Daniel Taborda Garzon        |ctabordagarzon@gmail.com                          |+57 300 7971407      |
+|Maikel Tamayo García                |maikelfox8400@gmail.com                           |+57 323 4021020      |
+|Simón Gallego Morales               |simon.23051997@gmail.com                          |+57 321 7085550      |
 
  
