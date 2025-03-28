@@ -19,7 +19,7 @@
 ### José Ángel Mejía Medina  
 ### Correo: joseangelmejiamedina@gmail.com
 ### tel: +57 322 5602635
-### carlos daniel taborda garzon
+### Carlos Daniel Taborda Garzon
 ### Correo: ctabordagarzon@gmail.com
 ### tel: +57 300 7971407
 ### Maikel Tamayo García 
