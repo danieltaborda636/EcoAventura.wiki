@@ -6,8 +6,7 @@
 ##diagrama flujo
 ![Diagrama Navegacion EcoAventura drawio](https://github.com/user-attachments/assets/09e12bae-bbe8-444f-b115-26755dc179a3)
 ##diagrama de clases
-![EcoAventura_2](https://github.com/user-attachments/assets/f8dfa51b-0982-4d39-83c0-82b0aef6758f)
-
+![EcoAventura_2 drawio](https://github.com/user-attachments/assets/92ad9f8b-0c08-49e7-9492-16d4f75a4eaa)
 # Estilo arquitectónico(Monolito, Microservicio)
 # Componentes principales y su responsabilidad
 # Herramientas utilizadas
