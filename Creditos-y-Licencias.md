@@ -1,4 +1,4 @@
-# Equipo de desarrollo(Nombre, Correo, Contacto)
+# Equipo de desarrollo
 |Nombre                              |Correo                                            |Teléfono             |
 |------------------------------------|--------------------------------------------------|---------------------|
 |José Ángel Mejía Medina             |joseangelmejiamedina@gmail.com                    |+57 322 5602635      |
