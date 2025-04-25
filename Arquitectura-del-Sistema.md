@@ -7,6 +7,19 @@
 ![Diagrama Navegacion EcoAventura drawio](https://github.com/user-attachments/assets/09e12bae-bbe8-444f-b115-26755dc179a3)
 ##diagrama de clases
 ![EcoAventura_2 drawio](https://github.com/user-attachments/assets/92ad9f8b-0c08-49e7-9492-16d4f75a4eaa)
+
 # Estilo arquitectónico(Monolito, Microservicio)
+El proyecto ecoAventura actualmente utiliza una arquitectura monolítica, donde el frontend y el backend están integrados en un mismo repositorio y ejecutados como una sola unidad. Esta decisión permite una implementación más rápida y sencilla durante la fase inicial del proyecto. En futuras versiones se evaluará migrar a microservicios para mejorar la escalabilidad y el mantenimiento modular.
+
 # Componentes principales y su responsabilidad
+Responsabilidad: Interfaz de usuario para los turistas y visitantes.
+Tecnologías: HTML, CSS, JavaScript (posiblemente con framework como React o Vue).
+Funcionalidades:
+Visualización de rutas ecoturísticas
+Páginas de municipios con información turística
+Mapa interactivo con puntos de interés
+Registro e inicio de sesión
+Formulario de comentarios
+
 # Herramientas utilizadas
+HTML5 / CSS3 / JavaScript
