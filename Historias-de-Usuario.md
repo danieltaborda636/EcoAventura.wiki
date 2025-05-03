@@ -1,3 +1,165 @@
+## HU001 - Registro de turistas
+
+| **Elemento**                       | **Descripción**                                                                                                                    |
+|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Registro de turistas               | Como turista, quiero poder registrarme en la página web para acceder a información personalizada y guardar mis sitios favoritos.  |
+| **Criterios de aceptación**        | - El usuario puede registrarse en la página web y en la app ingresando correo, nombre de usuario y contraseña.<br>- La página muestra un mensaje si el correo ingresado ya está registrado.<br>- Se envía un correo de confirmación después del registro.<br>- El usuario puede iniciar sesión con su correo y contraseña registrados.<br>- No se permite iniciar sesión si no ha confirmado el correo electrónico.<br>- El usuario puede acceder a su perfil, modificar información personal y cerrar sesión en cualquier momento.<br>- El usuario puede ver un listado con sus sitios favoritos en cualquier momento. |
+| **Prototipo de la información detallada** | [Enlace o imagen del prototipo aquí]                                                                                               |
+
+### Criterio/Revisión
+| Criterio      | Revisión                                                                                                                                                                                   |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente | La funcionalidad de registro se puede desarrollar y probar de manera autónoma, sin depender de otras historias o funcionalidades.                                                          |
+| Negociable    | Los detalles de la implementación son flexibles y pueden ajustarse, manteniendo siempre el objetivo principal de permitir el registro de turistas.                                       |
+| Valiosa       | Aporta valor al usuario final al permitir que el turista se registre y, así, acceda a información personalizada y guarde sitios turísticos favoritos, lo que mejora la experiencia y satisfacción del cliente. |
+| Estimable     | Cuenta con criterios claros (ingreso de nombre, correo, contraseña, correo de confirmación, etc.), lo que permite estimar el esfuerzo y velocidad de desarrollo con precisión.           |
+| Pequeña       | Está definida en un alcance limitado y concreto, lo que facilita su implementación en un solo sprint sin que represente una gran porción del proyecto.                                      |
+| Testeable     | Cada uno de los criterios de aceptación es verificable mediante pruebas, asegurando que se pueda confirmar la correcta implementación de la funcionalidad.                                 |
+
+---
+
+
+
+
+
+## HU002 - Visualización de sitios ecoturísticos
+
+| *Elemento*                         | *Descripción*                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Visualización de sitios ecoturísticos          | Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan.|
+| *Criterios de aceptación*          | - Cada sitio en el listado debe incluir un nombre, una imagen representativa y una breve descripción.<br>- La página del sitio debe incluir al menos 3 imágenes del lugar.<br>- Las imágenes deben cargarse correctamente sin afectar el rendimiento del sitio.<br>- El usuario puede marcar sitios como favoritos. |
+| *Prototipo de la información detallada* | [![listado-lugares.png](https://i.postimg.cc/MGx5jyp6/listado-lugares.png)](https://postimg.cc/3kSms0GV)                                                                 |
+
+#### Criterios INVEST
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | Los datos sobre ubicación y actividades pueden actualizarse sin afectar otras partes.                                                   |
+| Negociable    | Se pueden modificar detalles como el formato de presentación de la información o los filtros sin alterar la funcionalidad principal.                                                       |
+| Valiosa       | Brinda información clara y completa para que los usuarios puedan tomar decisiones informadas.                                          |
+| Estimable     | Cada sección tiene un alcance bien definido, lo que facilita su estimación en términos de esfuerzo y desarrollo.                                          |
+| Pequeña       | No hay sobrecarga de información en un solo bloque, lo que facilita su gestión.                                                              |
+| Testeable     | Los enlaces, imágenes y botones pueden probarse para asegurar su funcionamiento.                 |
+
+
+## HU003 - Filtro por categoría
+
+| *Elemento*                         | *Descripción*                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Filtro por categoría         | Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.|
+| *Criterios de aceptación*          | - Al aplicar un filtro, el listado solo muestra los sitios que pertenecen a la(s) categoría(s) seleccionada(s).<br>- En dispositivos móviles, los filtros deben ser accesibles y funcionales sin afectar la experiencia de navegación.<br>- El usuario puede seleccionar múltiples categorías simultáneamente para una búsqueda más específica.<br>- Si el usuario aplica un filtro y luego revisa un sitio en detalle, al regresar al listado los filtros deben seguir activos. |
+| *Prototipo de la información detallada* | [![busqueda.png](https://i.postimg.cc/mDSggW6Z/busqueda.png)](https://postimg.cc/wy7pwZpn)                                                                |
+
+#### Criterios INVEST
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | Cada criterio puede implementarse y probarse sin depender de otro.                                                   |
+| Negociable    | Se pueden discutir mejoras en la interfaz, como el diseño de los filtros o la forma en que se aplican.                                                      |
+| Valiosa       | Reduce el tiempo de exploración y ayuda a encontrar opciones relevantes rápidamente.                                         |
+| Estimable     | Se puede medir en términos de cantidad de filtros aplicados y velocidad de respuesta del sistema.                                         |
+| Pequeña       | La funcionalidad de filtrado es específica y bien delimitada.                                                              |
+| Testeable     | Se pueden realizar pruebas para verificar que los resultados sean precisos y que el tiempo de carga sea óptimo.                 |
+
+
+
+## HU004 - Búsqueda de sitios
+
+| *Elemento*                         | *Descripción*                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Búsqueda de sitios        | Como usuario, quiero poder buscar un sitio ecoturístico por nombre o ubicación para encontrarlo fácilmente.|
+| *Criterios de aceptación*          | - El usuario puede ingresar el nombre de un sitio ecoturístico en un campo de búsqueda.<br>- La búsqueda debe mostrar solo los sitios que coincidan con el término ingresado.<br>- El campo de búsqueda debe estar visible y accesible en la interfaz.<br>- Si el usuario accede al detalle de un sitio y regresa al listado, la búsqueda debe mantenerse. |
+| *Prototipo de la información detallada* |                                                               |
+
+#### Criterios INVEST
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | La búsqueda por nombre o ubicación puede implementarse sin depender de otras funciones como filtros o categorías.                                                   |
+| Negociable    | Puede modificarse la interfaz para mejorar la usabilidad sin afectar la funcionalidad central.                                                     |
+| Valiosa       | Ahorra tiempo al usuario al evitar la navegación manual por largas listas.                                         |
+| Estimable     | Se puede medir en términos de tiempo de respuesta de la búsqueda y precisión de los resultados.                                        |
+| Pequeña       | La funcionalidad de búsqueda es clara y bien delimitada.                                                              |
+| Testeable     | Se pueden hacer pruebas de rendimiento para garantizar que la búsqueda sea rápida.                |
+
+
+## HU005 - Geolocalización de sitios
+
+| **Elemento**                         | **Descripción**                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Geolocalización de sitios            | Como usuario, quiero visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita. |
+| **Criterios de aceptación**          | - El usuario puede visualizar un mapa interactivo en la página web y la app móvil.<br>- El mapa muestra la ubicación exacta de cada sitio ecoturístico.<br>- Cada sitio en el mapa incluye al menos: nombre, descripción, imagen y ubicación.<br>- El usuario puede interactuar con el mapa realizando acciones como zoom, desplazamiento y selección de sitios. |
+| **Prototipo de la información detallada** | [Enlace o imagen del prototipo aquí]                                                                 |
+
+### Criterio/Revisión
+| Criterio      | Revisión                                                                                                                              |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente | La geolocalización de sitios puede desarrollarse y probarse de manera autónoma, sin depender de otras historias o funcionalidades.      |
+| Negociable    | Los detalles de la implementación del mapa interactivo son flexibles y pueden ajustarse, manteniendo siempre el objetivo principal de mostrar la ubicación precisa de los sitios. |
+| Valiosa       | Aporta valor al usuario al permitirle planear visitas con información geográfica precisa, mejorando la experiencia y satisfacción del cliente. |
+| Estimable     | Cuenta con criterios claros (funciones de zoom, desplazamiento, marcadores), lo que permite estimar el esfuerzo de desarrollo con precisión. |
+| Pequeña       | Está definida en un alcance limitado y concreto (solo mapa interactivo), facilitando su implementación en un solo sprint sin sobredimensionar el proyecto. |
+| Testeable     | Cada uno de los criterios de aceptación es verificable mediante pruebas de carga, interacción y precisión de ubicación en el mapa.    |
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+## HU006 - Detalle del sitio ecoturístico
+
+| *Elemento*                         | *Descripción*                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Detalle del sitio ecoturístico       | Como usuario, quiero poder ver la información detallada de un sitio ecoturístico (horarios, tarifas, recomendaciones) para planificar mejor mi experiencia.|
+| *Criterios de aceptación*          | - El usuario puede acceder a la información detallada de un sitio ecoturístico desde el listado o la búsqueda.<br>- Las imágenes y mapas deben mostrarse sin afectar el tiempo de carga.<br>- Se debe asegurar que los textos tengan un contraste adecuado y sean legibles.<br>- La información debe poder actualizarse fácilmente en caso de cambios en tarifas u horarios. |
+| *Prototipo de la información detallada* |                                                               |
+
+#### Criterios INVEST
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | La funcionalidad de ver detalles (horarios, tarifas, recomendaciones, etc.) se puede desarrollar y probar sin depender de otros módulos (como búsqueda o filtrado).                                                  |
+| Negociable    | Permitir que se discuta la inclusión de nuevas secciones o la modificación de la estructura sin comprometer la funcionalidad base.                                                   |
+| Valiosa       | Verificar que los datos ofrecidos (horarios, tarifas, recomendaciones) sean útiles y pertinentes para la toma de decisiones del usuario.                                         |
+| Estimable     | Garantizar que los elementos a desarrollar tengan un alcance bien definido para facilitar su estimación en la planificación del proyecto.                                       |
+| Pequeña       | Dividir la información detallada en secciones claras (horarios, tarifas, recomendaciones, ubicación) para facilitar su implementación y posibles actualizaciones en iteraciones sucesivas.                                                             |
+| Testeable     | Se pueden crear casos de prueba para verificar que la información se muestre correctamente en diferentes dispositivos y navegadores.               |
+
+
+## HU007 - Calificación y comentarios
+
+| **Elemento**                         | **Descripción**                                                                                       |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Calificación y comentarios           | Como turista, quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité.    |
+| **Criterios de aceptación**          | - El usuario puede dejar una calificación en forma de estrellas (1 a 5).<br>- El usuario puede escribir un comentario.<br>- Los comentarios se muestran públicamente.<br>- Solo usuarios registrados pueden comentar. |
+| **Prototipo de la información detallada** | [Enlace o imagen del prototipo aquí]                                                                 |
+
+#### Criterios INVEST
+| Criterio      | Revisión                                                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| Independiente | Puede desarrollarse de forma autónoma.                                                   |
+| Negociable    | Formato y campos pueden ajustarse.                                                       |
+| Valiosa       | Fomenta la confianza y guía a otros usuarios.                                           |
+| Estimable     | Claros requisitos permiten estimación precisa.                                           |
+| Pequeña       | Alcance limitado y claro.                                                               |
+| Testeable     | Se verifica la creación y visualización de calificaciones y comentarios.                 |
+
+---
+
+
+
+
+
+
+
+
+
+
+
 ## HU008 - Guardar sitios favoritos
 
 | *Elemento*                         | *Descripción*                                                                                       |
